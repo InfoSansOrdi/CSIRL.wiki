@@ -1,9 +1,9 @@
 Bienvenu sur le wiki CSIRL !
 
-Nous utilisons le wiki suivant : http://wiki.nybi.cc/index.php/CSIRL
+C'est le moment de le peupler et de l'améliorer. Un peu de matériel se trouve encore sur le wiki suivant : http://wiki.nybi.cc/index.php/CSIRL
 
 ================================
 
 Welcome to the CSIRL wiki!
 
-This is the wiki we actually use : http://wiki.nybi.cc/index.php/CSIRL
+It's time to improve it. Some resources can be still found on the following wiki : http://wiki.nybi.cc/index.php/CSIRL
