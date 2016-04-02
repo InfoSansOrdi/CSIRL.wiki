@@ -1,9 +1,5 @@
 Bienvenu sur le wiki CSIRL !
 
-C'est le moment de le peupler et de l'améliorer. Un peu de matériel se trouve encore sur le wiki suivant : http://wiki.nybi.cc/index.php/CSIRL
+C'est le moment de le peupler et de l'améliorer. Un peu de matériel se trouve encore sur le wiki suivant : http://wiki.nybi.cc/index.php/CSIRL (à migrer).
 
-================================
-
-Welcome to the CSIRL wiki!
-
-It's time to improve it. Some resources can be still found on the following wiki : http://wiki.nybi.cc/index.php/CSIRL
+N'hésitez pas à ajouter de sliens, des ressources, des commentaires, etc.
