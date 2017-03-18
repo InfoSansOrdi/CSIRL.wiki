@@ -12,5 +12,5 @@ Vous trouverez sur cette page toutes les ressources que nous avons créé autour
 
 Pour simplifier la prise en main de ces activités par les collègues qui souhaiteraient les refaire autour d'eux, le service vidéo d'Inria a filmé le déroulement de ces activités. Nous avons également un livret, qui sera «bientôt» fini. J'espère que vous trouverez ces ressources utiles.
 
-Tout notre matériel est diffusé sous licence CC-BY-SA, et les sources sont disponibles dans ce
-[projet github](https://github.com/InfoSansOrdi/CSIRL). N'hésitez pas à nous faire part de vos améliorations.
+Tout notre matériel est diffusé sous licence CC-BY-SA, et les sources sont disponibles dans 
+[ce projet github](https://github.com/InfoSansOrdi/CSIRL). N'hésitez pas à nous faire part de vos améliorations.
