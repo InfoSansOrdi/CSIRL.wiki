@@ -1,15 +1,16 @@
-Bienvenu sur le wiki CSIRL !
+Contrairement à ce que beaucoup de monde pense, les ordinateurs ne sont pas la seule raison d'être de l'informatique. Pour preuve, ce projet développe diverses activités à faire avec des pions, des jetons ou des bouts de bois, mais sans aucun ordinateur et même sans électricité. Pourtant, ces petits jeux permettront à chacun de découvrir de manière ludique les notions au cœur de l'informatique: ce qu'est un algorithme et qu'est ce qui fait qu'un algorithme est meilleur qu'un autre, ou encore comment coder et transmettre une information.
 
-C'est le moment de le peupler et de l'améliorer. Un peu de matériel se trouve encore sur le wiki suivant : http://wiki.nybi.cc/index.php/CSIRL (à migrer).
+Le but de ce projet est ainsi de développer du matériel présentant l'informatique et la science qui se cache derrière ce terme, le tout sans ordinateur.
 
-N'hésitez pas à ajouter des liens, des ressources, des commentaires, etc.
+### Activité sur les algorithmes
 
-Et si vous avez un nom correct à proposer… il ne faut pas hésiter non plus : 
-* CSIRL = Computer Science In Real Life : pas génial pour un projet francophone grand public
-* ID ~ IDée = Informatique Débranchée / Déconnectée : traduction directe de CS unplugged
-* ISO = Informatique Sans Ordinateur : dommage pour l'acronyme
-* …
+Notre première activité disponible vise à présenter la notion d'algorithme au travers de trois petites activités d'informatique débranchée.
 
-=> finalement, nous avons retenu InfoSansOrdi. C'est parlant pour des francophones. Le projet a été migré de mon compte vers le groupe InfoSansOrdi.
+La séance, qui dure environ une heure, a été testée sur des publics différents lors de diverses opérations portes-ouvertes du laboratoire : des lycéens sans connaissance informatique préalable ou des (futurs) professeurs d'informatique du secondaire. À chaque fois, un animateur présente les activités à un groupe d'une dizaines de participants en un peu plus d'une heure. Il est nécessaire de garder du temps de discussion car finalement, le plus intéressant n'est pas de débiter son discours aux participants, mais plutôt de répondre aux questions que l'on suscite.
 
-La doc devrait être construite par ici : https://github.com/InfoSansOrdi/InfoSansOrdi
+Vous trouverez sur cette page toutes les ressources que nous avons créé autour de ces activités. Nous avons une plache de pions à découper et un petit livre redonnant les éléments clé de l'animation en un A4 à distribuer aux participants (voir le mode d'emploi au verso du document). En général, nous imprimons une quantité suffisante de ces deux supports pour que chaque participant reparte avec un exemplaire pour rejouer l'activité avec ses proches.
+
+Pour simplifier la prise en main de ces activités par les collègues qui souhaiteraient les refaire autour d'eux, le service vidéo de l'inria a filmé le déroulement de ces activités. Nous avons également un livret, qui sera «bientôt» fini. J'espère que vous trouverez ces ressources utiles.
+
+Tout notre matériel est diffusé sous licence CC-BY-SA, et les sources sont disponibles dans le
+projet github adéquat. N'hésitez pas à nous faire part de vos améliorations.
